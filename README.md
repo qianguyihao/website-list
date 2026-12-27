@@ -130,6 +130,10 @@
 
 - 手写体文稿生成器：https://vtool.pro/handwriting/index.html
 
+- NOVIP 大学生免费工具箱：<https://novip.site/>
+
+106 个免费在线工具：PDF 合并/压缩/转 Word、报名照片压到指定 KB、一寸证件照、期末成绩反推、简历制作等。免登录、无水印、优先浏览器本地处理，没有 VIP。
+
 
 ### 计算器
 
